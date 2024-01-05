@@ -2,7 +2,7 @@
 ADDTopic is a jar application that will take a XML file as input and generate another XML file as output using a taxonomy mapping file.
 </p>
 <p>
-<b>command for setup and running this application:</b><br>
+<h3>command for setup and running this application:</h3>
 clone from git<br>
 cd to project directory<br>
 run mvn clean install<br>
@@ -15,6 +15,12 @@ java -jar target/addtopics-bin/addtopics.jar -src <input_dir> -output <output_di
 </p>
 <p>
 Some XML files can be found here:
- [https://ibfd.atlassian.net/browse/CDEV-39](https://ibfd.atlassian.net/browse/CDEV-39)
+ https://ibfd.atlassian.net/browse/CDEV-39
 </p>
-<p>Different types of XML files needs different types of changes</p>
+
+<h3>Taxonomy mapping</h3>
+
+<p>It gives directions about the changes. It can be found in the src/xsl folder in the project.</p>
+<h3>Different files and changes</h3>
+<p>Different types of XML files needs different types of changes. For example: XML with taxtopics, XML with topics (TNS), meta xml, Outline files, publications.xml, WTL-taxonomy, IRS taxonomy.
+</p>
