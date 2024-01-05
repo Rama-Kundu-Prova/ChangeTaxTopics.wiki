@@ -17,3 +17,4 @@ java -jar target/addtopics-bin/addtopics.jar -src <input_dir> -output <output_di
 Some XML files can be found here:
  [https://ibfd.atlassian.net/browse/CDEV-39](https://ibfd.atlassian.net/browse/CDEV-39)
 </p>
+<p>Different types of XML files needs different types of changes</p>
